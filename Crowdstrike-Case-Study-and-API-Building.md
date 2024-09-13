@@ -8,30 +8,39 @@ This section will include the following information:
 * References
 
 ## Problem Statement
-This project will review vulnerability of endpoints that cause major downtimes. It will explore the different cases of endpoint breaches, both internal and external. The vulnerability includes viruses, lack of backups, failed updates and hacking attempts among others.
+Endpoints are critical components of any network, but they are often vulnerable to various types of breaches, leading to significant downtime and data loss. Common vulnerabilities include viruses, lack of backups, failed updates, and hacking attempts. These issues can result in severe disruptions to business operations and security breaches. This project aims to review these vulnerabilities in-depth, focusing on endpoint breaches from both internal and external sources, and evaluate the effectiveness of current solutions and preventative measures.
 
 ## Placeholder Literary Review
 
-Pick the project topic you are most excited about for your first deep dive.
-The example here is quite academic and goes over the research articles that covered my problem statements. You can also find solutions on web pages and share a link to them. Your work does not have to be very academic, but you need to do this section to understand if your work is needed:
+A comprehensive literary review is necessary to understand the scope and impact of endpoint vulnerabilities and API security. This review will cover:
 
-## Topic 1 - Literature Review
+1. Endpoint Vulnerabilities:
+
+Internal and External Breaches: Examination of case studies and research on how breaches occur, including detailed analysis of real-world incidents.
+Malware and Viruses: Studies on the types of malware that affect endpoints and their impact.
+Backup and Update Failures: Analysis of how failures in backups and updates contribute to vulnerabilities.
+API Security:
+
+2. API Vulnerabilities: Review of common API security issues and breaches, including case studies and research articles.
+API Versioning: Exploration of best practices for API versioning and deployment strategies to ensure minimal downtime.
+
+**References:**
+Endpoint Security and Best Practices
+Understanding API Security Vulnerabilities
+API Versioning Strategies
 
 ## Methodology
-This section describes what I am to accomplish and how.
+To address the problem, the project will involve the following methodologies:
 
-## Crowdstrike Case-study - Methodology
-* Researching and documenting similar cases and references
-* How they were resolved
-* What was disclosed against what could have actually happened
-* A discription of affected systems
-* Station APIs versus live APIs and their updates
+Crowdstrike Case Study:
 
-## API Building - Methodology
+Research and Documentation: Investigate historical data and case studies related to Crowdstrike and similar endpoint security breaches.
+Resolution Analysis: Examine how these cases were resolved and compare disclosed information against actual impacts.
+System Description: Describe the systems affected in these cases, focusing on vulnerabilities and the response measures taken.
+API Security:
 
-Possible solutions:
-API-Versioning".
-
+API Building and Security: Research and document best practices for securing APIs, including versioning strategies to avoid downtime.
+API Versioning: Implement a versioning strategy where new API versions run alongside existing ones to ensure seamless transitions with minimal downtime.
 The trick is, you deploy a newer version of your endpoint alongside - so you are running the old and new version of your api at the same time and then you can switch seamlessly in your frontend without downtime. (or nearly without).
 
 
