@@ -16,18 +16,19 @@ A comprehensive literary review is necessary to understand the scope and impact 
 
 1. Endpoint Vulnerabilities:
 
-Internal and External Breaches: Examination of case studies and research on how breaches occur, including detailed analysis of real-world incidents.
-Malware and Viruses: Studies on the types of malware that affect endpoints and their impact.
-Backup and Update Failures: Analysis of how failures in backups and updates contribute to vulnerabilities.
-API Security:
+* Internal and External Breaches: Examination of case studies and research on how breaches occur, including detailed analysis of real-world incidents.
+* Malware and Viruses: Studies on the types of malware that affect endpoints and their impact.
+* Backup and Update Failures: Analysis of how failures in backups and updates contribute to vulnerabilities.
 
-2. API Vulnerabilities: Review of common API security issues and breaches, including case studies and research articles.
-API Versioning: Exploration of best practices for API versioning and deployment strategies to ensure minimal downtime.
+2. API Security:
+
+* API Vulnerabilities: Review of common API security issues and breaches, including case studies and research articles.
+* API Versioning: Exploration of best practices for API versioning and deployment strategies to ensure minimal downtime.
 
 **References:**
-Endpoint Security and Best Practices
-Understanding API Security Vulnerabilities
-API Versioning Strategies
+* [Endpoint Security and Best Practices](https://www.ninjaone.com/blog/endpoint-security-8-best-practices/)
+* [Understanding API Security Vulnerabilities](https://owasp.org/www-project-api-security/)
+* [API Versioning Strategies](https://cloud.google.com/apis/design/versioning)
 
 ## Methodology
 To address the problem, the project will involve the following methodologies:
@@ -61,21 +62,23 @@ The project will address endpoint vulnerabilities by:
 
 * Research and document endpoint vulnerabilities and resolution strategies.
 * Analyze API security best practices and develop an API versioning strategy.
-* Create detailed reports based on case studies and practical implementations.
+* Create detailed reports based on case studies and practical implementations.<br>
+
 **Out-of-Scope:**
 
 * Full-scale deployment of the proposed solutions.
 * Development of new API infrastructure or major changes to existing APIs beyond versioning strategies.
 
 ### References
-Crowdstrike Case Studies
-[API Security Best Practices](https://www.api-security.io/)
-API Versioning and Deployment
 ---
+* [Crowdsrtike Incident ](https://www.city.ac.uk/news-and-events/news/2024/july/expert-reaction-to-crowdstrike-it-disaster)
+* [Learning from Crowdstrike](https://www.umgc.edu/blog/crowdstrike)
+* [API Security Best Practices](https://www.api-security.io/)
+* [Endpoints Vulnerability](https://www.ineteconomics.org/perspectives/blog/crowdstrike-lessons-liability-shields-fuel-risky-practices-expert-warns)
+* [API Versioning and Deployments](https://cloud.google.com/endpoints/docs/frameworks/java/handling-api-versioning)
 
 ## Progress Reports
-
-Here are the progress reports on the proposed projects:
+Here are the progress reports:
 
 1. **Progress Report 1** - IndexedDB Forensic Analysis Tool
 2. **Progress Report 2** - IndexedDB Forensic Analysis Tool
