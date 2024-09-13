@@ -10,7 +10,7 @@ This section will include the following information:
 ## Problem Statement
 Endpoints are critical components of any network, but they are often vulnerable to various types of breaches, leading to significant downtime and data loss. Common vulnerabilities include viruses, lack of backups, failed updates, and hacking attempts. These issues can result in severe disruptions to business operations and security breaches. This project aims to review these vulnerabilities in-depth, focusing on endpoint breaches from both internal and external sources, and evaluate the effectiveness of current solutions and preventative measures.
 
-## Placeholder Literary Review
+## Literary Review
 
 A comprehensive literary review is necessary to understand the scope and impact of endpoint vulnerabilities and API security. This review will cover:
 
