@@ -34,16 +34,43 @@ To address the problem, the project will involve the following methodologies:
 
 Crowdstrike Case Study:
 
-Research and Documentation: Investigate historical data and case studies related to Crowdstrike and similar endpoint security breaches.
+* **Research and Documentation:** Investigate historical data and case studies related to Crowdstrike and similar endpoint security breaches.
 Resolution Analysis: Examine how these cases were resolved and compare disclosed information against actual impacts.
 System Description: Describe the systems affected in these cases, focusing on vulnerabilities and the response measures taken.
 API Security:
 
-API Building and Security: Research and document best practices for securing APIs, including versioning strategies to avoid downtime.
+* **API Building and Security:** Research and document best practices for securing APIs, including versioning strategies to avoid downtime.
 API Versioning: Implement a versioning strategy where new API versions run alongside existing ones to ensure seamless transitions with minimal downtime.
 The trick is, you deploy a newer version of your endpoint alongside - so you are running the old and new version of your api at the same time and then you can switch seamlessly in your frontend without downtime. (or nearly without).
 
+# Proposed Solution
+The project will address endpoint vulnerabilities by:
 
+1. Conducting a Detailed Analysis:
+
+* Analyze historical breaches to understand the causes and responses.
+* Provide recommendations for improving endpoint security based on case studies.
+
+2. Implementing API Versioning:
+
+* Develop and deploy an API versioning strategy that allows running multiple versions of an API simultaneously. This approach minimizes downtime and ensures a smooth transition between API versions.
+
+## Scope
+---
+**In-Scope:**
+
+* Research and document endpoint vulnerabilities and resolution strategies.
+* Analyze API security best practices and develop an API versioning strategy.
+* Create detailed reports based on case studies and practical implementations.
+**Out-of-Scope:**
+
+* Full-scale deployment of the proposed solutions.
+* Development of new API infrastructure or major changes to existing APIs beyond versioning strategies.
+
+### References
+Crowdstrike Case Studies
+[API Security Best Practices](https://www.api-security.io/)
+API Versioning and Deployment
 ---
 
 ## Progress Reports
