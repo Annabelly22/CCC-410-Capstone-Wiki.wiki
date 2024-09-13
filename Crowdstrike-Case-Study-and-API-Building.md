@@ -14,13 +14,13 @@ Endpoints are critical components of any network, but they are often vulnerable 
 
 A comprehensive literary review is necessary to understand the scope and impact of endpoint vulnerabilities and API security. This review will cover:
 
-1. Endpoint Vulnerabilities:
+1. Topic 1 - Endpoint Vulnerability:
 
 * Internal and External Breaches: Examination of case studies and research on how breaches occur, including detailed analysis of real-world incidents.
 * Malware and Viruses: Studies on the types of malware that affect endpoints and their impact.
 * Backup and Update Failures: Analysis of how failures in backups and updates contribute to vulnerabilities.
 
-2. API Security:
+2. Topic 2- API Security:
 
 * API Vulnerabilities: Review of common API security issues and breaches, including case studies and research articles.
 * API Versioning: Exploration of best practices for API versioning and deployment strategies to ensure minimal downtime.
