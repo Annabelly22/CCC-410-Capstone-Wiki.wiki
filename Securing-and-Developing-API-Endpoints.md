@@ -33,11 +33,9 @@ To address the problem, the project will involve the following methodologies:
 Resolution Analysis: Examine how these cases were resolved and compare disclosed information against actual impacts.
 System Description: Describe the systems affected in these cases, focusing on vulnerabilities and the response measures taken.
 
-API Endpoint Security:
-
 * **API Building and Security:** Research and document best practices for securing APIs, including versioning strategies to avoid downtime.
 API Versioning: Implement a versioning strategy where new API versions run alongside existing ones to ensure seamless transitions with minimal downtime.
-The trick is, you deploy a newer version of your endpoint alongside - so you are running the old and new version of your api at the same time and then you can switch seamlessly in your frontend without downtime. (or nearly without).
+The trick is, you deploy a newer version of your endpoint alongside - so you are running the old and new versions of your API at the same time and then you can switch seamlessly in your frontend without downtime. (or nearly without).
 
 # Proposed Solution
 The project will address endpoint vulnerabilities by:
