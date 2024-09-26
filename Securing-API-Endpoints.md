@@ -13,14 +13,10 @@ Endpoints are critical components of any network, but they are often vulnerable 
 
 A comprehensive literary review is necessary to understand the scope and impact of endpoint vulnerabilities and API security. This review will cover:
 
-1. Topic 1 - Endpoint Vulnerability:
-
+Securing API Endpoints:
 * Internal and External Breaches: Examination of case studies and research on how breaches occur, including detailed analysis of real-world incidents.
 * Malware and Viruses: Studies on the types of malware that affect endpoints and their impact.
 * Backup and Update Failures: Analysis of how failures in backups and updates contribute to vulnerabilities.
-
-2. Topic 2- API Security:
-
 * API Vulnerabilities: Review of common API security issues and breaches, including case studies and research articles.
 * API Versioning: Exploration of best practices for API versioning and deployment strategies to ensure minimal downtime.
 
@@ -32,12 +28,11 @@ A comprehensive literary review is necessary to understand the scope and impact 
 ## Methodology
 To address the problem, the project will involve the following methodologies:
 
-Crowdstrike Case Study:
-
-* **Research and Documentation:** Investigate historical data and case studies related to Crowdstrike and similar endpoint security breaches.
+* **Research and Documentation:** Investigate historical data and case studies related to endpoint security breaches.
 Resolution Analysis: Examine how these cases were resolved and compare disclosed information against actual impacts.
 System Description: Describe the systems affected in these cases, focusing on vulnerabilities and the response measures taken.
-API Security:
+
+API Endpoint Security:
 
 * **API Building and Security:** Research and document best practices for securing APIs, including versioning strategies to avoid downtime.
 API Versioning: Implement a versioning strategy where new API versions run alongside existing ones to ensure seamless transitions with minimal downtime.
