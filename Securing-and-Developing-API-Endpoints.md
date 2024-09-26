@@ -1,3 +1,5 @@
+The purpose of this project is to identify and address vulnerabilities in API endpoints, which are critical components of network security. This will be done by analyzing common breaches and evaluating current preventative measures, the project will propose effective solutions, particularly focusing on API versioning strategies to minimize downtime and enhance security.
+
 This section will include the following information:
 * Problem Statement
 * Literary Review
