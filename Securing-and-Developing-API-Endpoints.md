@@ -7,26 +7,27 @@ This section will include the following information:
 * Proposed Solution (how you will address the problem)
 * Scope
 * References
-
+---
 ## Problem Statement
 Endpoints are critical components of any network, but they are often vulnerable to various types of breaches, leading to significant downtime and data loss. Common vulnerabilities include viruses, lack of backups, failed updates, and hacking attempts. These issues can result in severe disruptions to business operations and security breaches. This project aims to review these vulnerabilities in-depth, focusing on endpoint breaches from both internal and external sources, and evaluate the effectiveness of current solutions and preventative measures.
 
 ## Literary Review
-
+---
 A comprehensive literary review is necessary to understand the scope and impact of endpoint vulnerabilities and API security. This review will cover:
 
-Securing API Endpoints:
 * Internal and External Breaches: Examination of case studies and research on how breaches occur, including detailed analysis of real-world incidents.
 * Backup and Update Failures: Analysis of how failures in backups and updates contribute to vulnerabilities.
 * API Vulnerabilities: Review of common API security issues and breaches, including case studies and research articles.
 * API Versioning: Exploration of best practices for API versioning and deployment strategies to ensure minimal downtime.
 
 **References:**
+---
 * [Endpoint Security and Best Practices](https://www.ninjaone.com/blog/endpoint-security-8-best-practices/)
 * [Understanding API Security Vulnerabilities](https://owasp.org/www-project-api-security/)
 * [API Versioning Strategies](https://cloud.google.com/apis/design/versioning)
 
 ## Methodology
+---
 To address the problem, the project will involve the following methodologies:
 
 * **Research and Documentation:** Investigate historical data and case studies related to endpoint security breaches.
@@ -38,6 +39,7 @@ API Versioning: Implement a versioning strategy where new API versions run along
 The trick is, you deploy a newer version of your endpoint alongside - so you are running the old and new versions of your API at the same time and then you can switch seamlessly in your frontend without downtime. (or nearly without).
 
 # Proposed Solution
+---
 The project will address endpoint vulnerabilities by:
 
 1. Conducting a Detailed Analysis:
