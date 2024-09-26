@@ -65,8 +65,6 @@ The project will address endpoint vulnerabilities by:
 
 ### References
 ---
-* [Crowdsrtike Incident ](https://www.city.ac.uk/news-and-events/news/2024/july/expert-reaction-to-crowdstrike-it-disaster)
-* [Learning from Crowdstrike](https://www.umgc.edu/blog/crowdstrike)
 * [API Security Best Practices](https://www.api-security.io/)
 * [Endpoints Vulnerability](https://www.ineteconomics.org/perspectives/blog/crowdstrike-lessons-liability-shields-fuel-risky-practices-expert-warns)
 * [API Versioning and Deployments](https://cloud.google.com/endpoints/docs/frameworks/java/handling-api-versioning)
