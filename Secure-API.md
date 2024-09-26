@@ -1,4 +1,3 @@
-# Crowdstrike Case-study and API Security
 This section will include the following information:
 * Problem Statement
 * Literary Review
