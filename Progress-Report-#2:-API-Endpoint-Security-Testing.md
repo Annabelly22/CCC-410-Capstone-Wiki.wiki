@@ -3,7 +3,7 @@
 
 **Progress Overview:**
 
-In the past week, the following have been completed or are actively being pursued:
+In the past week, the following have been completed or are actively being worked on:
 
 1. **Testing Environment:**
    - Successfully completed the installation of Postman and OWASP ZAP in the virtual machine (VM) environment.
