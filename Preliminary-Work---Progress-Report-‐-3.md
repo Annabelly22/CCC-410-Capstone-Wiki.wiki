@@ -10,6 +10,8 @@ In this phase, the focus has been on completing the test execution, analyzing th
    - Finalized the remaining tests for authorization and input validation, ensuring a comprehensive assessment of security measures.
    - Conducted tests on additional endpoints related to user management. Preliminary findings suggest potential vulnerabilities in session management that require further investigation.
 
+![image](https://github.com/user-attachments/assets/582be001-2340-412c-b736-67d889c97090)
+
 2. **Results Analysis:**
    - Thoroughly reviewed test outcomes to identify patterns of vulnerabilities. A notable finding is the susceptibility of the input fields to SQL injection and Cross-Site Scripting (XSS) attacks.
    - Prepared a detailed report summarizing the test findings, highlighting critical vulnerabilities and potential risk scenarios, which has been shared with the development team for immediate action.
