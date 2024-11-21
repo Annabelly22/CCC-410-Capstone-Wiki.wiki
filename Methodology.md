@@ -1,17 +1,16 @@
 
-### Draft Workflow of Tests for API Endpoint Security
+### Draft Workflow of Testing API Endpoint Security
 
 1. **Preparation Phase:**
-   - Review API documentation to understand functionality and security requirements.
+   - API documentation to understand security requirements.
    - Set up a controlled testing environment using Postman and relevant security testing tools (e.g., OWASP ZAP, Burp Suite).
 
-2. **Initial Vulnerability Assessment:**
-   - Conduct a preliminary scan of the API endpoints using automated tools to identify common vulnerabilities.
+2. **First Vulnerability Assessment:**
+   - A preliminary scan of the API endpoints using automated tools to identify common vulnerabilities.
 
 3. **Testing Workflow:**
    - **Authentication Test:**
-     - Test with valid authentication tokens.
-     - Test with expired and invalid tokens.
+     - Test with authentication tokens.
      - Verify access denial for unauthorized users.
 
    - **Authorization Test:**
@@ -22,14 +21,13 @@
      - Send various types of input, including:
        - Malicious payloads (e.g., SQL injection, XSS).
        - Extremely large inputs to test for buffer overflow vulnerabilities.
-     - Verify that the API correctly sanitizes and validates inputs.
 
    - **Rate Limiting Test:**
      - Send a high volume of requests in a short time frame (e.g., 100 requests in 10 seconds).
      - Monitor API responses to ensure rate limiting is enforced (e.g., receiving 429 Too Many Requests errors).
 
    - **Data Exposure Test:**
-     - Query the API for sensitive data fields (e.g., user credentials, personal information).
+     - Query the API for sensitive data fields.
      - Check for unnecessary data exposure in API responses.
 
    - **Session Management Test:**
@@ -37,7 +35,7 @@
      - Verify that session tokens are invalidated after logout.
 
 4. **Post-Testing Phase:**
-   - Document findings from each test, noting specific vulnerabilities and security weaknesses identified.
+   - Document findings from each test, noting specific vulnerabilities and security weaknesses found.
    - Implement recommended security improvements based on test results.
 
 5. **Post-hoc Testing:**
@@ -49,4 +47,4 @@
    - Highlight improvements in security, including decreased vulnerability exploitation and improved access controls.
 
 7. **Final Reporting:**
-   - Prepare a detailed report summarizing the testing methodology, findings, improvements made, and recommendations for ongoing security practices.
+   - Prepare a report summarizing the methodology, findings, improvements made, and recommendations for security practices.
