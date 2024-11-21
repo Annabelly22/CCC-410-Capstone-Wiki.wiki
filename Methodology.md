@@ -1,7 +1,7 @@
 
-## ### Draft Workflow of Testing API Endpoint Security
+## Draft Workflow of Testing API Endpoint Security
 
-### ## ### Environment:
+### Environment:
 * Postman for API testing and OWASP ZAP for security scanning in VM environment.
 * A controlled VM environment using a local server to host the API for testing purposes.
 
