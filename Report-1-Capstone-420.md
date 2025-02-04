@@ -1,0 +1,43 @@
+
+1. Setting Up the Development Environment
+- Install Node.js and npm (Node Package Manager) on your machine.
+- Set up a new directory for your project and initialize a new Node.js project using:
+  ```bash
+  mkdir capstone-api
+  cd capstone-api
+  npm init -y
+  ```
+![image](https://github.com/user-attachments/assets/c73df9b0-df75-46fa-9566-89df29936dc1)
+
+2. Installed Dependencies and Javascript within postman to build out the API
+- Install Express and other necessary libraries:
+  ```bash
+  npm install express mongoose jsonwebtoken bcryptjs dotenv
+  ```
+
+3. Created the API Structure
+- Create a basic folder structure:
+  ```
+  /capstone-api
+  ├── /models
+  ├── /routes
+  ├── /controllers
+  ├── server.js
+  └── .env
+  ```
+## Created API structure in Postman
+
+![image](https://github.com/user-attachments/assets/1714919a-6a51-4eea-8e84-b20cedb93554)
+
+* Researched securty measures that can be integrated.
+* Created API structure
+
+4. Integrated Docker into Postman for Mongodb and storage for the API
+
+![image](https://github.com/user-attachments/assets/f7df8319-fe93-41d6-9912-c9b75a61e0d9)
+
+5. Building out website using python, java and css on postman. To be deployed using docker and github
+![image](https://github.com/user-attachments/assets/5ef21a56-e371-42c9-be6d-047b44294cb6)
+
+
+
