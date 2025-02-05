@@ -1,6 +1,10 @@
 
 1. Setting Up the Development Environment
 - Install Node.js and npm (Node Package Manager) on your machine.
+
+![image](https://github.com/user-attachments/assets/418e6ee3-0b2f-44d4-8a7f-17aa80c057b7)
+
+
 - Set up a new directory for your project and initialize a new Node.js project using:
   ```bash
   mkdir capstone-api
@@ -25,6 +29,9 @@
   ├── server.js
   └── .env
   ```
+- Install Postman
+![image](https://github.com/user-attachments/assets/fdb4a70b-52d8-4d8b-b4e6-1a74b784e129)
+
 ## Created API structure in Postman
 
 ![image](https://github.com/user-attachments/assets/1714919a-6a51-4eea-8e84-b20cedb93554)
