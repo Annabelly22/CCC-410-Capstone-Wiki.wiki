@@ -11,13 +11,16 @@
   cd capstone-api
   npm init -y
   ```
-![image](https://github.com/user-attachments/assets/c73df9b0-df75-46fa-9566-89df29936dc1)
+![image](https://github.com/user-attachments/assets/46686c38-142d-47a5-bd6d-3e6f8647bfc8)
+
 
 # Installed Dependencies and Javascript within postman to build out the API
 - Install Express and other necessary libraries:
   ```bash
   npm install express mongoose jsonwebtoken bcryptjs dotenv
   ```
+![image](https://github.com/user-attachments/assets/8d462bb5-9f3c-45cf-9571-ea88338a62f8)
+
 
 ## Created the API Structure
 - Create a basic folder structure:
@@ -33,7 +36,7 @@
 ![image](https://github.com/user-attachments/assets/fdb4a70b-52d8-4d8b-b4e6-1a74b784e129)
 
 ## Created API structure in Postman
-
+![image](https://github.com/user-attachments/assets/c73df9b0-df75-46fa-9566-89df29936dc1)
 ![image](https://github.com/user-attachments/assets/1714919a-6a51-4eea-8e84-b20cedb93554)
 
 * Researched securty measures that can be integrated.
