@@ -79,7 +79,7 @@ This project involves building a RESTful API for a web application that handles 
   └── .env
   ```
 
-Step 4: Implement the API Features
+### Step 4: Implement the API Features
 1. **Define Models**: Create a user model in the `/models` folder using Mongoose (for MongoDB).
    ```javascript
    const mongoose = require('mongoose');
