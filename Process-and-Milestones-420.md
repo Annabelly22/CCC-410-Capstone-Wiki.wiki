@@ -54,16 +54,16 @@ This project involves building a RESTful API for a web application that handles 
 ## Practical Approach
 
 ### Step 1: Set Up the Development Environment
-- Install Node.js and npm (Node Package Manager) on your machine.
-- Set up a new directory for your project and initialize a new Node.js project using:
+- Installed Node.js and npm (Node Package Manager) on your machine.
+- Set up directory for initializing a new Node.js project using:
   ```bash
   mkdir capstone-api
   cd capstone-api
   npm init -y
   ```
 
-### Step 2: Install Dependencies
-- Install Express and other necessary libraries:
+### Step 2: Installed Dependencies
+- Installed Express and other necessary libraries:
   ```bash
   npm install express mongoose jsonwebtoken bcryptjs dotenv
   ```
@@ -79,8 +79,8 @@ This project involves building a RESTful API for a web application that handles 
   └── .env
   ```
 
-### Step 4: Implement the API Features
-1. **Define Models**: Create a user model in the `/models` folder using Mongoose (for MongoDB).
+### Step 4: Implemented the API Features
+1. **Define Models**: Created a user model in the `/models` folder using Mongoose (for MongoDB).
    ```javascript
    const mongoose = require('mongoose');
 
@@ -92,7 +92,7 @@ This project involves building a RESTful API for a web application that handles 
    module.exports = mongoose.model('User', UserSchema);
    ```
 
-2. **Set Up Routes**: Create routes in the `/routes` folder for user registration and login.
+2. **Set Up Routes**: Created routes in the `/routes` folder for user registration and login.
    ```javascript
    const express = require('express');
    const router = express.Router();
@@ -104,20 +104,20 @@ This project involves building a RESTful API for a web application that handles 
    module.exports = router;
    ```
 
-3. **Implement Controllers**: In the `/controllers` folder, implement the logic for registration and login, including password hashing and JWT issuance.
+3. **Implemented Controllers**: In the `/controllers` folder, implement the logic for registration and login, including password hashing and JWT issuance.
 
-4. **Connect to MongoDB**: In `server.js`, connect to your MongoDB database using Mongoose.
+4. **Connected to MongoDB**: In `server.js`, connect to your MongoDB database using Mongoose.
 
 5. **Set Up Middleware**: Use middleware for error handling and authentication.
 
-### Step 5: Test the API
+### Step 5: Tested the API
 - Use Postman to test the endpoints for registration and login.
 - Ensure you handle edge cases, such as duplicate users and incorrect passwords.
 
-#### Step 6: Document the API
+#### Step 6: Documenting the API
 - Use Swagger to document your API by defining endpoints and their expected inputs/outputs.
 
-### Step 7: Deploy the API
+### Step 7: Deploying the API
 - Create a Heroku account and install the Heroku CLI.
 - Deploy your application:
   ```bash
@@ -127,8 +127,8 @@ This project involves building a RESTful API for a web application that handles 
   git push heroku master
   ```
 
-### Step 8: Monitor and Maintain
-- Set up logging and error tracking to monitor the API's performance and usage.
+### Step 8: Monitoring and Maintaining
+- Setting up logging and error tracking to monitor the API's performance and usage.
 
 
 
