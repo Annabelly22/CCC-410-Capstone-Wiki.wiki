@@ -2,10 +2,10 @@
 ![image](https://github.com/user-attachments/assets/ef1a2491-8f7c-4c47-936c-eddcf98bcb96)
 
 Created Security Check Modules
-security_checks/ – A module for security test functions. Each function was implemented inside its respective file, e.g.:
-check_authentication.py (handles authentication testing)
-check_rate_limiting.py (tests rate limiting)
-check_input_validation.py (validates input security)
+security_checks/ – A module for security test functions. Each function was implemented inside its respective file, e.g.:<br>
+* check_authentication.py (handles authentication testing)
+* check_rate_limiting.py (tests rate limiting)
+* check_input_validation.py (validates input security)
 
 ![image](https://github.com/user-attachments/assets/9a6a03a6-5783-414e-9182-822a46f2ee65)
 
