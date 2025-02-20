@@ -24,4 +24,4 @@ To test the API, the following curl command was used to verify that the API is r
 >'{"api_url": "https://example.com"}'<br>
 <br>
 
-
+This command sends a POST request to the local server at http://localhost:5000/scan with the specified JSON payload ({"api_url": "https://example.com"}). The headers indicate the content type as JSON to ensure proper parsing.
