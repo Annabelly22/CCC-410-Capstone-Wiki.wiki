@@ -1,5 +1,5 @@
 
-# Setting Up the Development Environmenttting Up the Development Environment
+# Setting Up the Development Environment
 - Install Node.js and npm (Node Package Manager) on your machine.
 
 ![image](https://github.com/user-attachments/assets/418e6ee3-0b2f-44d4-8a7f-17aa80c057b7)
