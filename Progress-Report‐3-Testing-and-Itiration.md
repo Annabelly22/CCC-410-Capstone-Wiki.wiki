@@ -6,9 +6,16 @@ Started server in Vscode terminal:<br>
 ![image](https://github.com/user-attachments/assets/d50cc755-1c48-4365-84c6-27803120e244)
 
 # Security Implementation
-Current level of security installation that has been implemented. Tools in use to move API to cloud as well as database in use (MongoDB), Postman and Git<br>
-curl command was used to test the API as well as check its content and whether it was running correctly:
+Tools in Use:
+* API Deployment to the Cloud: The API is being moved to the cloud for better scalability and access control.
+* Database: MongoDB is being used as the database, offering high performance and flexibility.
+* Postman: Used for testing API endpoints and ensuring correct implementation of security features.
+* Git: Version control system for tracking changes and collaborating on the project.<br>
 
+![image](https://github.com/user-attachments/assets/f406a373-c58e-418f-989e-96e28320ef92)
+
+## API Testing Using curl Command
+To test the API, the following curl command was used to verify that the API is running correctly and to check its content:
 
 > $headers = @{
 >     "Content-Type" = "application/json"<br>
@@ -17,4 +24,4 @@ curl command was used to test the API as well as check its content and whether i
 >'{"api_url": "https://example.com"}'<br>
 <br>
 
-![image](https://github.com/user-attachments/assets/f406a373-c58e-418f-989e-96e28320ef92)
+
