@@ -25,3 +25,7 @@ To test the API, the following curl command was used to verify that the API is r
 <br>
 
 This command sends a POST request to the local server at http://localhost:5000/scan with the specified JSON payload ({"api_url": "https://example.com"}). The headers indicate the content type as JSON to ensure proper parsing.
+
+## React Installation for GUI
+![image](https://github.com/user-attachments/assets/b2ca3e44-1f39-4758-bc30-d51c1e8036ce)
+
