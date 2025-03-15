@@ -11,3 +11,7 @@ Although this course is for NodeJS, it still has useful information for building
 ![image](https://github.com/user-attachments/assets/b2ca3e44-1f39-4758-bc30-d51c1e8036ce)
 
 ![image](https://github.com/user-attachments/assets/8784f0f6-b85f-4283-9efe-8f8fa9f057d4)
+
+NMP Security Assessment
+nmp was utilized to fix security issues with the server
+![image](https://github.com/user-attachments/assets/c71ddc45-e2f6-4913-8533-be8c5b0fb785)
