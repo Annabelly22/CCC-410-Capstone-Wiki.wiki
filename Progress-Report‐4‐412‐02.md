@@ -25,3 +25,7 @@ npm was utilized to fix security issues with the server<br>
 
 ### Implementing GUI Features
 The next step consists of creating the UI with React. Using dotenv for sensitive data management.
+
+## GUI Online
+With nvm and React setup, the GUI Interface is online. Its been designed to fit the fuction and purpose of the API and can be expanded to add features.
+![image](https://github.com/user-attachments/assets/910ec6be-0220-481a-8c32-ce9bf3b73a68)
