@@ -18,3 +18,10 @@ npm was utilized to fix security issues with the server<br>
 
 ### Fixes Implemented:<br>
 ![image](https://github.com/user-attachments/assets/da09c3ee-af40-4665-873f-07eba0024be6)
+
+Running the GUI
+![image](https://github.com/user-attachments/assets/e5dc311c-a138-41d1-83be-f4c0c44d787e)
+![image](https://github.com/user-attachments/assets/a0f4e336-4bed-4788-a113-b6f0612615fe)
+
+Implementing GUI Features.
+The next step consists of creating the UI with React. Using dotenv for sensitive data management.
