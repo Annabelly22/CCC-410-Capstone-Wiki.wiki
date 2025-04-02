@@ -29,3 +29,16 @@ The next step consists of creating the UI with React. Using dotenv for sensitive
 ## GUI Online
 With nvm and React setup, the GUI Interface is online. Its been designed to fit the fuction and purpose of the API and can be expanded to add features.
 ![image](https://github.com/user-attachments/assets/910ec6be-0220-481a-8c32-ce9bf3b73a68)
+
+Backend, with Auth APIs, JWT token functionality has been created and tested in postman
+![Screenshot 2025-03-24 at 12 44 57 PM](https://github.com/user-attachments/assets/00387c39-a1ac-430d-9f25-a89a454df78f)
+
+## Preliminary Results
+The backend for handline security assessments has been drawn out allowing it to handle client information safely and securely while assessing the security posture of the clients interface as well.
+
+![Screenshot 2025-04-02 at 4 44 25 PM](https://github.com/user-attachments/assets/65034719-83ac-4610-b1b9-ca1890b6cce9)
+
+## Client Usability and GUI
+The website interface and GUI have been designed and optimized for simplicity. Allowing everyday users and organizations to take advantage of API Defender
+![Screenshot 2025-04-02 at 4 44 16 PM](https://github.com/user-attachments/assets/414adb4e-d27f-4985-9a4d-c4b5cb458b87)
+![Screenshot 2025-04-02 at 4 43 39 PM](https://github.com/user-attachments/assets/f8e1bd3d-bae1-404b-904d-f26beb4c31b0)
