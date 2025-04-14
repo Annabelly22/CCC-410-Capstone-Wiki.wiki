@@ -12,7 +12,7 @@ The domain has been setup using Hostinger under the address api-defender.com. Tr
 For now the goal is to use a VPS from Digital Ocean to eliminate lag and ensure maximum up time. 
 
 
-## Backend connectivity with VPS**
+## Backend connectivity with VPS
 
 server {
     server_name api.api-defender.com;
@@ -30,10 +30,12 @@ server {
 }
 
 
-**Frontend connection between the frontend and the domain**
+## Frontend connection between the frontend and the domain
+
 
 server {
     root /var/www/capstone-webapp/dist;
+
     server_name api-defender.com;
     index index.html index.htm;
     location / {
@@ -43,15 +45,16 @@ server {
 }
 
 ## VPS setup
-Pull the git to get capstone server and frontend
-Connect nginx to the VPS to deploy the domain/website
+* Pull the git to get capstone server and frontend
+* Connect nginx to the VPS to deploy the domain/website<br>
 
 
 ![image](https://github.com/user-attachments/assets/212d5421-26b1-4abd-9e40-ffa62f9bd388)
 
 * Domain and subdomain has been connected to the VPS. 
 * Https has been activated for the account
-* Certbot has been used to request a certificate for the website and secure the website. 
+* Certbot has been used to request a certificate for the website and secure the website. <br>
+
 ![image](https://github.com/user-attachments/assets/abe09066-4989-4893-9223-86ae82caa86b)
 
 ## Next Steps
